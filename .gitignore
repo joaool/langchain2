@@ -3,7 +3,7 @@
 
 # Python virtual environment (if you are using one)
 venv/
-.venv/
+.venv/gitgit
 env/
 
 # Python cache files

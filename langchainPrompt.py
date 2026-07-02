@@ -10,7 +10,7 @@ load_dotenv()
 city_input = st.text_input("Enter a city:", value="Paris")
 size_input = st.selectbox("Explanation length:", ["short", "medium", "detailed"])
 # 3. Create a trigger button
-if st.button("Generate Our git Guide"):
+if st.button("Generate our Guide"):
     # 4. Use the inputs to generate the prompt and get the result
     model = ChatOpenAI(model_name="gpt-4o-mini", temperature=0)
 
